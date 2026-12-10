@@ -70,11 +70,18 @@ export default function ProjectCard({ project, active, onToggle }) {
     onToggle();
   };
 
+  const handleKeyDown = (e) => {
+    if (e.target !== e.currentTarget || (e.key !== 'Enter' && e.key !== ' ')) return;
+    e.preventDefault();
+    onToggle();
+  };
+
   return (
     <article
       tabIndex={0}
       aria-label={`${name} — ${t.work.cardLabel}`}
       onClick={handleClick}
+      onKeyDown={handleKeyDown}
       className={`project-card rounded-lg cursor-pointer group ${active ? 'is-active' : ''}`}
     >
       {/* Default face: screenshot (or architecture diagram) */}
@@ -95,15 +102,9 @@ export default function ProjectCard({ project, active, onToggle }) {
 
         <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-meta text-secondary-body pt-1">
           <span dir="ltr">{stack}</span>
-          {repos.length ? (
-            <div className="flex flex-wrap items-center gap-2">
-              <RepoButtons repos={repos} name={name} />
-            </div>
-          ) : (
-            <span className="text-[#6B71E3]">
-              {t.work.details} <Arrow>→</Arrow>
-            </span>
-          )}
+          <span className="text-[#6B71E3]">
+            {t.work.details} <Arrow>→</Arrow>
+          </span>
         </div>
       </div>
 
