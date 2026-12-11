@@ -35,11 +35,13 @@ export default {
   },
   work: {
     title: 'أعمال مختارة',
-    hint: 'مرّر المؤشر أو المس البطاقة للتفاصيل',
+    hint: 'مرّر المؤشر أو المس DeployHub لعرض التفاصيل',
     details: 'التفاصيل',
     cardLabel: 'بطاقة مشروع',
     screenshot: 'لقطة شاشة',
     demo: 'عرض مباشر',
+    showMore: 'عرض المزيد',
+    showLess: 'عرض أقل',
     projects: {
       deployhub: {
         label: 'بنية CI/CD',

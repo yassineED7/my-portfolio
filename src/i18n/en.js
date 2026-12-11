@@ -35,11 +35,13 @@ export default {
   },
   work: {
     title: 'Selected Work',
-    hint: 'Hover or tap card for details',
+    hint: 'Hover or tap DeployHub for details',
     details: 'Details',
     cardLabel: 'project card',
     screenshot: 'screenshot',
     demo: 'Live demo',
+    showMore: 'Show more',
+    showLess: 'Show less',
     projects: {
       deployhub: {
         label: 'CI/CD Architecture',
